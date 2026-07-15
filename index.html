@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create an Account</title>
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+  <div class="mobile-screen">
+    
+    <div class="status-bar">
+      <div class="status-icons">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+    
+    <div class="auth-content">
+      <h1>Create an account</h1>
+      <p class="subtitle">create your account, it takes less than a minute. Enter your email and password</p>
+
+      <div class="tab-container">
+        <button class="tab-btn" id="tabLogin">Login</button>
+        <button class="tab-btn active" id="tabRegister">Register</button>
+      </div>
+
+      <form id="authForm" class="input-form">
+        
+        <div class="input-card">
+          <div class="icon-box ">
+            <i class="far fa-user"><img src="" alt=""></i>
+          </div>
+          <div class="field-box">
+            <label>Your Name</label>
+            <input type="text" value="MD Ahsanulla" required autocomplete="name">
+          </div>
+        </div>
+
+        <div class="input-card">
+          <div class="icon-box">
+            <i class="far fa-envelope"></i>
+          </div>
+          <div class="field-box">
+            <label>Email Address</label>
+            <input type="email" value="ahsanulla@1354165.com" required autocomplete="email">
+          </div>
+        </div>
+
+        <div class="input-card">
+          <div class="icon-box">
+            <i class="far fa-lock-alt"></i>
+            <i class="fas fa-lock"></i>
+          </div>
+          <div class="field-box">
+            <label>Password</label>
+            <input type="password" value="password123" id="passwordInput" required autocomplete="new-password">
+          </div>
+          <button type="button" class="btn-toggle-pass" id="togglePassword">
+            <i class="far fa-eye-slash"></i>
+          </button>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">Register</button>
+      </form>
+
+      <div class="divider">
+        <span>Or login with</span>
+      </div>
+
+      <div class="social-grid">
+        <button class="btn-social tile">
+          <img src="https://wikimedia.org" alt="Google">
+          <span>Google</span>
+        </button>
+        <button class="btn-social tile">
+          <i class="fab fa-apple"></i>
+          <span>Apple</span>
+        </button>
+      </div>
+
+      <button class="btn-social full-width-social">
+        <i class="fab fa-facebook"></i>
+        <span>Continue with Facebook</span>
+      </button>
+
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
